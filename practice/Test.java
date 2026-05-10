@@ -1,0 +1,6 @@
+public class Test {
+    public static void main(String[] args) {
+        Test obj = new Test();
+        obj.main(args);   // 👈 calling main() again
+    }
+}
